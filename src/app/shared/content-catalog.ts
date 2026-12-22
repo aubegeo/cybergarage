@@ -61,6 +61,7 @@ export const ARTICLE_CATALOG: Record<string, string[]> = {
     'zero-trust-architecture',
   ],
   fpga: [
+    'yosys-synthese-fpga-open-source',
     'zephyr-rtos-threads-ordonnancement',
     'lecons-du-dev-embarque',
     'traitement-video-temps-reel',
